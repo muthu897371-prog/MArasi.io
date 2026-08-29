@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Assist — Student Assistant</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="app-shell"><aside class="sidebar">
+<div class="brand"><span class="brand-icon">✦</span><div><strong>AI Assist</strong><small>Student Assistant</small></div></div>
+<div class="side-card"><span class="status-dot"></span><div><strong>Offline-first</strong><small>Local AI connection</small></div></div>
+<button class="new-chat" id="newChat">＋ New conversation</button>
+<div class="tips"><p>Try asking</p>
+<button class="suggestion">When is the semester exam?</button>
+<button class="suggestion">How do I apply for leave?</button>
+<button class="suggestion">What are the library timings?</button>
+<button class="suggestion">Semester fees eppo pay pannanum?</button></div>
+<footer>Built for student support<br><span>GitHub-ready hackathon project</span></footer>
+</aside>
+<main class="chat-area"><header class="topbar"><div><h1>Student AI Assistant</h1><p>Ask in English, Tamil, or Tanglish.</p></div><span class="connection" id="connection">Checking backend…</span></header>
+<section class="messages" id="messages"><div class="welcome"><div class="hero-icon">✦</div><h2>How can I help you today?</h2><p>Ask about exams, fees, attendance, library, departments, notices, or campus services.</p></div></section>
+<div class="composer-wrap"><div class="composer"><textarea id="input" rows="1" placeholder="Type your question…"></textarea><button class="icon-btn" id="micBtn">🎙️</button><button class="send-btn" id="sendBtn">Send <span>➤</span></button></div><div class="composer-note">AI Assist uses trusted local knowledge when available. Verify important dates with your college.</div></div>
+</main></div><script src="script.js"></script></body></html>

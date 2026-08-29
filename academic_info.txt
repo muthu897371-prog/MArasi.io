@@ -1,0 +1,18 @@
+ACADEMIC INFORMATION — SAMPLE DATA
+
+Semester examination dates:
+The exact dates should be taken from the latest official examination notice.
+Do not assume dates from this demo file.
+
+Attendance:
+Students should check the latest attendance policy issued by their institution
+and department.
+
+Results:
+Students should use the official college/university result portal or contact
+the examination cell for verified result information.
+
+Course registration:
+Students should follow the latest registration notice and department instructions.
+
+IMPORTANT: Replace this demo document with official academic information.

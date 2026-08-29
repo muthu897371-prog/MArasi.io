@@ -1,0 +1,12 @@
+COLLEGE FAQ — SAMPLE DATA
+Replace this file with your actual college's verified information.
+
+Admissions: The admissions office handles application and document verification.
+Office hours: Monday to Friday, 9:30 AM to 4:30 PM.
+Student support: Contact the department office for course-specific questions.
+
+Leave: Students should submit leave requests through the college's approved
+leave process and obtain the required faculty/department approval.
+
+IMPORTANT: These are sample details for the hackathon demo. Replace them with
+official college information before real-world use.

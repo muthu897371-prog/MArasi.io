@@ -1,0 +1,13 @@
+CAMPUS NOTICES — SAMPLE DATA
+
+Library:
+Replace with the college's official library opening and closing hours.
+
+Fees:
+Replace with the latest official fee schedule and payment deadlines.
+
+Transport:
+Replace with current bus routes, timings, and transport office contact details.
+
+IMPORTANT: AI Assist must not fabricate current notices. Keep this file updated
+with official information.
